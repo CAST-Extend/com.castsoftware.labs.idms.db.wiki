@@ -50,7 +50,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)    | 
 
 
 <a name="configuration"></a>
@@ -110,7 +110,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
+![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Flow.JPG)
 
 
 The following objects will be displayed in CAST Enlighten.
@@ -130,15 +130,20 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| UseLink| Source file  | Eagle88 Tag  |
-| UseLink| Source file  | Eagle88 File  |
-| UseAccessReadLink| Source file  | Eagle88 File  |
-| UseAccessWriteLink| Source file  | Eagle88 File  |
+| accessLink| IDMS Set  | IDMS Area  |
+| callLink| IDMS Set  | IDMS Record  |
+| accessLink| Cobol  | IDMS Record  | BIND DML Verb
+| callLink| Cobol  | IDMS Record  | COnnect DML Verb
+| useDeleteLink| Cobol  | IDMS Record  | DisCOnnect,Erase DML Verb
+|accessLink |Cobol | IDMS Schema | Extract DML Verb
+|accessReadLink | Cobol | IDMS record | FIND,OBTAIN DML Verb
+|accessReadLink | Cobol | IDMS Area| Read DML Verb
+|accessWriteLink| Cobol | IDMS Area| Store, Write DML Verb
 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
+![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Flow.JPG)
 
 
 <a name="rules"></a>
