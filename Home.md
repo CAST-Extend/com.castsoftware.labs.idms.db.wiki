@@ -138,15 +138,15 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| accessLink| IDMS Set  | IDMS Area  |
-| callLink| IDMS Set  | IDMS Record  |
-| accessLink| Cobol  | IDMS Record  | BIND DML Verb
-| callLink| Cobol  | IDMS Record  | COnnect DML Verb
-| useDeleteLink| Cobol  | IDMS Record  | DisCOnnect,Erase DML Verb
-|accessLink |Cobol | IDMS Schema | Extract DML Verb
-|accessReadLink | Cobol | IDMS record | FIND,OBTAIN DML Verb
-|accessReadLink | Cobol | IDMS Area| Read DML Verb
-|accessWriteLink| Cobol | IDMS Area| Store, Write DML Verb
+| accessLink| idmsdb_set  | idmsdb_area  |
+| callLink| idmsdb_set  | idmsdb_record  |
+| accessLink| Cobol  | idmsdb_record  | BIND DML Verb
+| callLink| Cobol  | idmsdb_record  | COnnect DML Verb
+| useDeleteLink| Cobol  | idmsdb_record  | DisCOnnect,Erase DML Verb
+|accessLink |Cobol | idmsdb_schema | Extract DML Verb
+|accessReadLink | Cobol | idmsdb_record| FIND,OBTAIN DML Verb
+|accessReadLink | Cobol | idmsdb_area| Read DML Verb
+|accessWriteLink| Cobol | idmsdb_area| Store, Write DML Verb
 
 
 <a name="graphical"></a>
