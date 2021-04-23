@@ -28,6 +28,9 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction 
 This is an Technology Extension for CA IDMS DB Language.
 
+Extension is Compatible with AIP Console.
+
+
 <a name="situation"></a>
 # In what situation should you install this extension?
 If your application contains CA IDMS DB source code and you want to view these object types and their links with other objects, then you should install this extension.
