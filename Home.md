@@ -90,8 +90,25 @@ Simply right click the "combined group" schema and then select Manage Extensions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
-The source code for Eagle88 need to be delivered with the following file extensions:
+The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories.
+
+following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
+
+//IDMSCHEM EXEC PGM=IDMSCHEM
+//SYSCTL DD DSN=IDMS-SYSCTL-filename,DISP=SHR
+//SYSUDUMP DD SYSOUT=R
+//SYSLST DD SYSOUT=R
+//SYSPCH DD SYSOUT=R
+//SYSIPT DD *
+SIGNON … DICTNAME IS IDMS-DatabaseName
+PUNCH SCHEMA NAME IS Schemaname VERSION HIGH
+WITH AREAS
+ALSO WITH RECORDS
+ALSO WITH ELEMENTS
+ALSO WITH DETAILS
+ALSO WITH SETS
+
+The source code for IDMSS DB need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
