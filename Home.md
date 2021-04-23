@@ -94,19 +94,21 @@ The following points indicate how to extract source code, give instructions for 
 
 following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
 
-//IDMSCHEM EXEC PGM=IDMSCHEM
-//SYSCTL DD DSN=IDMS-SYSCTL-filename,DISP=SHR
-//SYSUDUMP DD SYSOUT=R
-//SYSLST DD SYSOUT=R
-//SYSPCH DD SYSOUT=R
-//SYSIPT DD *
-SIGNON … DICTNAME IS IDMS-DatabaseName
-PUNCH SCHEMA NAME IS Schemaname VERSION HIGH
-WITH AREAS
-ALSO WITH RECORDS
-ALSO WITH ELEMENTS
-ALSO WITH DETAILS
-ALSO WITH SETS
+# //IDMSCHEM EXEC PGM=IDMSCHEM
+# //SYSCTL DD DSN=IDMS-SYSCTL-filename,DISP=SHR
+# //SYSUDUMP DD SYSOUT=R
+# //SYSLST DD SYSOUT=R
+# //SYSPCH DD SYSOUT=R
+# //SYSIPT DD *
+# SIGNON … DICTNAME IS IDMS-DatabaseName
+# PUNCH SCHEMA NAME IS Schemaname VERSION HIGH
+# WITH AREAS
+# ALSO WITH RECORDS
+# ALSO WITH ELEMENTS
+# ALSO WITH DETAILS
+# ALSO WITH SETS
+***
+
 
 The source code for IDMSS DB need to be delivered with the following file extensions:
 
