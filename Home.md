@@ -115,6 +115,11 @@ Analyze your delivered application source code in the CAST Management Studio usi
 
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
 
+1. Read the UA log
+See messages prefixed by [com.castsoftware.labs.idms.db]
+
+2. Read the ApplicationExtensions log and ensure there are no errors. check the "Number of Links Created :" message.
+
 
 <a name="expect"></a>
 # What results can you expect?
