@@ -129,6 +129,8 @@ See messages prefixed by [com.castsoftware.labs.idms.db]
 
 ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Flow.JPG)
 
+<a name="objects"></a>
+List of custom objects
 
 The following objects will be displayed in CAST Enlighten.
 
@@ -142,8 +144,6 @@ The following objects will be displayed in CAST Enlighten.
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
-
-
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
