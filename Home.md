@@ -134,11 +134,13 @@ List of custom objects
 
 The following objects will be displayed in CAST Enlighten.
 
-* idmsdb_schema
-* idmsdb_set
-* idmsdb_record
-* idmsdb_area
-* idmsdb_subschema
+|Object Type   | Description |  
+| ------------- | ----------------- | 
+| idmsdb schema| idms db schema| 
+| idmsdb set| idms db set| 
+| idmsdb record| idms db record| 
+| idmsdb area| idms db area| 
+| idmsdb sub schema| idms db sub schema| 
 
 
 This translates to the following in CAST Enlighten: 
