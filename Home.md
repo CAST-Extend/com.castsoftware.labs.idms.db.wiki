@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.idms.db wiki!
+Welcome to the com.castsoftware.labs.wfl.db wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -26,14 +26,14 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an Technology Extension for CA IDMS DB Language.
+This is an Technology Extension for Unisys WFL Language.
 
 Extension is Compatible with AIP Console.
 
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains CA IDMS DB source code and you want to view these object types and their links with other objects, then you should install this extension.
+If your application contains Unisys WFL source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
 - Function Point Counting
@@ -42,7 +42,7 @@ Use Cases of Extension:
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on UA and end_application to create links between Cobol and IDMS artifacts.  
+It relies on UA and end_application to create links between Cobol and wfl artifacts.  
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.23 
 
@@ -58,7 +58,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 <a name="configuration"></a>
 # Configuration instructions
-Package the CA IDMS DB Source file with .idmsdb file extension. How to generate IDMS DB DDL? using Punch instruction. Contact application DBA for more details.
+Package the Unisys WFL Source files with .wfl file extension.
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
@@ -93,27 +93,16 @@ Simply right click the "combined group" schema and then select Manage Extensions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories.
-
-following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
-
-Sample JCL:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt
-
-
-Sample IDMS DB DDL file:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt
-***
-
-
-The source code for IDMSS DB need to be delivered with the following file extensions:
+The source code for WFL Source files need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| IDMS DB| *.idmsdb       | Mandatory   | 1 DB per file   |
+| wfl | *.wfl       | Mandatory   | 1 Source file    |
 
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting IDMS DB from the technology list.
+Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting WFL from the technology list.
 
 <a name="checks"></a>
 ## Checks to be performed upon analysis
@@ -121,7 +110,7 @@ Analyze your delivered application source code in the CAST Management Studio usi
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
 
 1. Read the UA log
-See messages prefixed by [com.castsoftware.labs.idms.db]
+See messages prefixed by [com.castsoftware.labs.unisys.wfl]
 
 2. Read the ApplicationExtensions log and ensure there are no errors. check the "Number of Links Created :" message.
 
@@ -136,11 +125,11 @@ The following objects will be displayed in CAST Enlighten.
 
 |Object Type   | Description |  
 | ------------- | ----------------- | 
-| idmsdb schema| idms db schema| 
-| idmsdb set| idms db set| 
-| idmsdb record| idms db record| 
-| idmsdb area| idms db area| 
-| idmsdb sub schema| idms db sub schema| 
+| wfldb schema| wfl db schema| 
+| wfldb set| wfl db set| 
+| wfldb record| wfl db record| 
+| wfldb area| wfl db area| 
+| wfldb sub schema| wfl db sub schema| 
 
 
 This translates to the following in CAST Enlighten: 
@@ -149,20 +138,20 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| accessLink| idmsdb_set  | idmsdb_area  |
-| callLink| idmsdb_set  | idmsdb_record  |
-| accessLink| Cobol  | idmsdb_record  | BIND DML Verb
-| callLink| Cobol  | idmsdb_record  | COnnect DML Verb
-| useDeleteLink| Cobol  | idmsdb_record  | DisCOnnect,Erase DML Verb
-|accessLink |Cobol | idmsdb_schema | Extract DML Verb
-|accessReadLink | Cobol | idmsdb_record| FIND,OBTAIN DML Verb
-|accessReadLink | Cobol | idmsdb_area| Read DML Verb
-|accessWriteLink| Cobol | idmsdb_area| Store, Write DML Verb
+| accessLink| wfldb_set  | wfldb_area  |
+| callLink| wfldb_set  | wfldb_record  |
+| accessLink| Cobol  | wfldb_record  | BIND DML Verb
+| callLink| Cobol  | wfldb_record  | COnnect DML Verb
+| useDeleteLink| Cobol  | wfldb_record  | DisCOnnect,Erase DML Verb
+|accessLink |Cobol | wfldb_schema | Extract DML Verb
+|accessReadLink | Cobol | wfldb_record| FIND,OBTAIN DML Verb
+|accessReadLink | Cobol | wfldb_area| Read DML Verb
+|accessWriteLink| Cobol | wfldb_area| Store, Write DML Verb
 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Flow.JPG)
+![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.wfl.db/blob/master/Flow.JPG)
 
 
 <a name="rules"></a>
@@ -185,6 +174,3 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
-
-## Version 1.0.1 Release Notes
-* Remove unwanted files from the folder.
