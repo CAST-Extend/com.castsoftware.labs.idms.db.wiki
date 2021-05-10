@@ -97,10 +97,10 @@ The following points indicate how to extract source code, give instructions for 
 
 following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
 
-Sample JCL: ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt)
+Sample JCL:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt
 
 
-Sample IDMS DB DDL file: ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt)
+Sample IDMS DB DDL file:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt
 ***
 
 
