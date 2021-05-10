@@ -97,8 +97,8 @@ The following points indicate how to extract source code, give instructions for 
 
 following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
 
-Sample JCL: https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt
-Sample IDMS DB DDL file: https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt
+Sample JCL: ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt)
+Sample IDMS DB DDL file: ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt)
 ***
 
 
@@ -126,8 +126,6 @@ See messages prefixed by [com.castsoftware.labs.idms.db]
 
 <a name="expect"></a>
 # What results can you expect?
-
-![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Flow.JPG)
 
 <a name="objects"></a>
 ##  List of custom objects
