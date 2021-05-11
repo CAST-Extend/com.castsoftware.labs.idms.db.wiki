@@ -100,7 +100,7 @@ following is the sample jcl to extact DDL for an IDMS Schema(Untested code):
 Sample JCL:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/Sample_jcl_Punch.txt
 
 
-Sample IDMS DB DDL file:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdb.txt
+Sample IDMS DB DDL file:  https://github.com/CAST-Extend/com.castsoftware.labs.idms.db/blob/master/schmprdt.idmsdb
 ***
 
 
