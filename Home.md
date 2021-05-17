@@ -188,3 +188,6 @@ none
 
 ## Version 1.0.1 Release Notes
 * Remove unwanted files from the folder.
+
+## Version 1.0.2 Release Notes
+*Updated GUID calculation logic.
