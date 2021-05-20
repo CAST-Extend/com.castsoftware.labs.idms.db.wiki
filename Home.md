@@ -191,3 +191,6 @@ none
 
 ## Version 1.0.2 Release Notes
 *Updated GUID calculation logic.
+
+## Version 1.0.3 Release Notes
+*Fixed performance issue.
