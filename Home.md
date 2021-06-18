@@ -196,4 +196,4 @@ none
 *Fixed performance issue.
 
 ## Version 1.0.4 Release Notes
-*Fixed a bug.
+*Create a copybook from IDMS DB file and Link it to IDMS DB Record.
