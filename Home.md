@@ -195,5 +195,5 @@ none
 ## Version 1.0.3 Release Notes
 *Fixed performance issue.
 
-## Version 1.0.4 Release Notes
+## Version 1.0.5 Release Notes
 *Create a copybook from IDMS DB file and Link it to IDMS DB Record.
