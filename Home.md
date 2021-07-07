@@ -197,3 +197,6 @@ none
 
 ## Version 1.0.5 Release Notes
 *Create a copybook from IDMS DB file and Link it to IDMS DB Record.
+
+## Version 1.0.6 Release Notes
+*Fixed a bug for file processing.
