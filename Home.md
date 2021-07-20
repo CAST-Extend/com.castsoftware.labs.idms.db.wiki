@@ -200,3 +200,6 @@ none
 
 ## Version 1.0.6 Release Notes
 *Fixed a bug for file processing.
+
+## Version 1.0.7 Release Notes
+*Fixed a bug with bookmark and changed accessLink from area to record to referlink in order to differentiate the link types.
