@@ -203,3 +203,6 @@ none
 
 ## Version 1.0.7 Release Notes
 *Fixed a bug with bookmark and changed accessLink from area to record to referlink in order to differentiate the link types.
+
+## Version 1.0.8 Release Notes
+*Fixed a bug of missing link between Cobol object and IDMS Object.
