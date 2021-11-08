@@ -104,11 +104,11 @@ Sample IDMS DB DDL file:  https://github.com/CAST-Extend/com.castsoftware.labs.i
 ***
 
 
-The source code for IDMSS DB need to be delivered with the following file extensions:
+The source code for IDMS DB need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| IDMS DB| *.idmsdb       | Mandatory   | 1 DB per file   |
+| IDMS DB       | *.idmsdb          | Mandatory           | 1 DB per file   |
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -149,15 +149,15 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| accessLink| idmsdb_set  | idmsdb_area  |
-| callLink| idmsdb_set  | idmsdb_record  |
-| accessLink| Cobol  | idmsdb_record  | BIND DML Verb
-| callLink| Cobol  | idmsdb_record  | COnnect DML Verb
-| useDeleteLink| Cobol  | idmsdb_record  | DisCOnnect,Erase DML Verb
-|accessLink |Cobol | idmsdb_schema | Extract DML Verb
-|accessReadLink | Cobol | idmsdb_record| FIND,OBTAIN DML Verb
-|accessReadLink | Cobol | idmsdb_area| Read DML Verb
-|accessWriteLink| Cobol | idmsdb_area| Store, Write DML Verb
+| accessLink      | idmsdb_set      | idmsdb_area     |
+| callLink        | idmsdb_set      | idmsdb_record   |
+| accessLink      | Cobol           | idmsdb_record   | BIND DML Verb
+| callLink        | Cobol           | idmsdb_record   | COnnect DML Verb
+| useDeleteLink   | Cobol           | idmsdb_record   | DisCOnnect,Erase DML Verb
+|accessLink       | Cobol           | idmsdb_schema   | Extract DML Verb
+|accessReadLink   | Cobol           | idmsdb_record   | FIND,OBTAIN DML Verb
+|accessReadLink   | Cobol           | idmsdb_area     | Read DML Verb
+|accessWriteLink  | Cobol           | idmsdb_area     | Store, Write DML Verb
 
 
 <a name="graphical"></a>
@@ -190,22 +190,22 @@ none
 * Remove unwanted files from the folder.
 
 ## Version 1.0.2 Release Notes
-*Updated GUID calculation logic.
+* Updated GUID calculation logic.
 
 ## Version 1.0.3 Release Notes
-*Fixed performance issue.
+* Fixed performance issue.
 
 ## Version 1.0.5 Release Notes
-*Create a copybook from IDMS DB file and Link it to IDMS DB Record.
+* Create a copybook from IDMS DB file and Link it to IDMS DB Record.
 
 ## Version 1.0.6 Release Notes
-*Fixed a bug for file processing.
+* Fixed a bug for file processing.
 
 ## Version 1.0.7 Release Notes
-*Fixed a bug with bookmark and changed accessLink from area to record to referlink in order to differentiate the link types.
+* Fixed a bug with bookmark and changed accessLink from area to record to referlink in order to differentiate the link types.
 
 ## Version 1.0.8 Release Notes
-*Fixed a bug of missing link between Cobol object and IDMS Object.
+* Fixed a bug of missing link between Cobol object and IDMS Object.
 
 ## Version 1.0.9 Release Notes
-*Fixed a bug of missing link between Cobol object and IDMS Object.
+* Fixed a bug of missing link between Cobol object and IDMS Object.
