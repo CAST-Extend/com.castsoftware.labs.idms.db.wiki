@@ -209,3 +209,6 @@ none
 
 ## Version 1.0.9 Release Notes
 * Fixed a bug of missing link between Cobol object and IDMS Object.
+
+## Version 1.0.10 Release Notes
+* Fixed performance bug.
