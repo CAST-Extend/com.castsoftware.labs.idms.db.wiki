@@ -212,3 +212,5 @@ none
 
 ## Version 1.0.10 Release Notes
 * Fixed performance bug.
+## Version 1.0.11 Release Notes
+* Upgraded Extension SDK API to 1.6.10 
