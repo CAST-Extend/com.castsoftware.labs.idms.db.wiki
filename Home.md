@@ -214,3 +214,6 @@ none
 * Fixed performance bug.
 ## Version 1.0.11 Release Notes
 * Upgraded Extension SDK API to 1.6.10 
+
+## Version 1.0.12 Release Notes
+* Added linux compatability
